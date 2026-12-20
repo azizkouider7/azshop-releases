@@ -1,1 +1,1 @@
-# azshop-releases
+# AZ Shop - ملفات التثبيت
